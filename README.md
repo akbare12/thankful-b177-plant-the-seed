@@ -6,7 +6,7 @@
 
 ## The text
 
-Thank you. You have spent the day judging other people's words, so I planted a seed for you in a small pot by the window. It is only a seed now, dark soil and nothing to see, but water it and something green will push up. It will grow whether you watch it or not, and it will be yours.
+Thank you. You have spent the day judging other people's words, so I planted a seed for you in a small pot by the window. It is only a seed now, dark soil and nothing to see, but water it and something green will push up. It will grow whether you watch it or not, and one morning it will be yours, green above the soil.
 
 ## About
 
